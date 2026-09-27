@@ -1,2 +1,5 @@
 # AJH-GEOG392-Lab
+
 Lab for geog392
+GIS GIS GIS GIS!
+I LOVE GIS!
